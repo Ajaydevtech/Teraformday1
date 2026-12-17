@@ -17,3 +17,12 @@ resource "aws_vpc" "dev" {
     Name = "ajay"
   }
 }
+
+#### creation of server #####
+
+resource "aws_instance" "ec2-dev" {
+ami = "ami-077b05da33b42e8ba"
+instance_type = "t3.micro"
+subnet_id = aws_subnet.new.id
+
+}
