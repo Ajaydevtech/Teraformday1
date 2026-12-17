@@ -17,3 +17,7 @@ resource "aws_s3_bucket" "name" {
   
 }
 
+resource "aws_sns_topic" "name" {
+    name = "topic-testing"
+  
+}
