@@ -13,6 +13,6 @@ resource "aws_subnet" "name" {
 }
 
 resource "aws_s3_bucket" "name" {
-    bucket = "demo-bucket-dev"
+    bucket = "demo-buk-dev"
   
 }
