@@ -16,3 +16,8 @@ resource "aws_s3_bucket" "name" {
     bucket = "demo-buk-dev"
   
 }
+
+resource "aws_sns_topic" "name" {
+    name = "topic-dev"
+  
+}
